@@ -91,6 +91,10 @@ Drop the `modules/` directory into your WHMCS install at the matching paths.
 - cURL extension enabled
 - SSL certificate on your WHMCS domain
 
+## Related
+
+- [flutterwave-whmcs-gateway](https://github.com/Decipher-PGFR/flutterwave-whmcs-gateway): the same approach for Flutterwave v3 Standard Checkout.
+
 ## Reference
 
 - [Korapay API docs](https://docs.korapay.com/)
